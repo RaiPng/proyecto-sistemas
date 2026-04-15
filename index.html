@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CBR600RR Performance</title>
+  <meta name="description" content="Sitio web temático sobre la Honda CBR600RR, con protagonismo especial para la generación 2007 a 2012.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+
+  <header class="site-header" id="inicio">
+    <nav class="nav container">
+      <a class="brand" href="#inicio">CBR600RR <span>Performance</span></a>
+      <div class="nav-links">
+        <a href="#inicio">Inicio</a>
+        <a href="#sobre">Nosotros</a>
+        <a href="#modelo">Modelo estrella</a>
+        <a href="#interactivo">Interacción</a>
+      </div>
+    </nav>
+
+    <section class="hero container">
+      <div class="hero-copy">
+        <p class="eyebrow">Empresa temática • Sitio principal</p>
+        <h1>La CBR600RR no solo es una moto deportiva: es una leyenda con carisma propio.</h1>
+        <p class="lead">
+          En CBR600RR Performance celebramos todos sus modelos, pero la generación 2007–2012 se lleva el aplauso por su estética,
+          equilibrio y esa sensación de precisión que la volvió favorita para tantos apasionados.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#modelo">Descubrir por qué</a>
+          <button class="btn btn-secondary" type="button" id="changeMessageBtn">Cambiar frase</button>
+        </div>
+
+        <div class="hero-stats">
+          <article>
+            <strong>599 cc</strong>
+            <span>Supersport de alma pura</span>
+          </article>
+          <article>
+            <strong>4 cilindros</strong>
+            <span>Respuesta fina y emocionante</span>
+          </article>
+          <article>
+            <strong>2007–2012</strong>
+            <span>La generación consentida</span>
+          </article>
+        </div>
+      </div>
+
+      <div class="hero-panel">
+        <div class="bike-card glass">
+          <p class="card-label">Modelo estrella</p>
+          <h2>CBR600RR 2007–2012</h2>
+          <p>
+            Una supersport que mezcla agresividad visual, tacto deportivo y confianza en curvas. Sigue viéndose seria, limpia y muy especial.
+          </p>
+          <div class="bike-visual" aria-hidden="true">
+            <div class="bike-shape">
+              <span class="wheel wheel-left"></span>
+              <span class="wheel wheel-right"></span>
+              <span class="body-line"></span>
+              <span class="tail"></span>
+              <span class="nose"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="section container" id="sobre">
+      <div class="section-heading">
+        <p class="section-kicker">Sobre el proyecto</p>
+        <h2>Una página que cumple con la práctica, pero con una apariencia mucho más seria.</h2>
+      </div>
+
+      <div class="about-grid">
+        <article class="glass info-card">
+          <h3>¿Quiénes somos?</h3>
+          <p>
+            Somos una empresa temática creada para una práctica de Desarrollo Web. Este sitio presenta el portal principal en un archivo
+            <strong>index.html</strong> y utiliza dos carpetas: <strong>css</strong> y <strong>js</strong>, cada una con su archivo correspondiente.
+          </p>
+        </article>
+
+        <article class="glass info-card accent-card">
+          <h3>Nuestra idea</h3>
+          <p>
+            Hablar de motos con una imagen moderna, destacando lo espectacular que puede verse una página simple cuando está bien presentada.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="modelo">
+      <div class="section-heading">
+        <p class="section-kicker">Lo mejor de la CBR</p>
+        <h2>Razones por las que sigue siendo tan admirada.</h2>
+      </div>
+
+      <div class="features-grid">
+        <article class="feature glass">
+          <span class="feature-number">01</span>
+          <h3>Diseño icónico</h3>
+          <p>Su silueta transmite velocidad incluso detenida. Tiene esa mezcla rara de elegancia, agresividad y limpieza visual.</p>
+        </article>
+
+        <article class="feature glass">
+          <span class="feature-number">02</span>
+          <h3>Motor emocionante</h3>
+          <p>En altas revoluciones se siente viva. Entrega una experiencia intensa sin perder ese tacto refinado que la hizo tan querida.</p>
+        </article>
+
+        <article class="feature glass">
+          <span class="feature-number">03</span>
+          <h3>Chasis equilibrado</h3>
+          <p>La generación 2007–2012 transmite confianza, precisión en curvas y una sensación de control que engancha muchísimo.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="interactivo">
+      <div class="interactive-layout">
+        <article class="glass interactive-card">
+          <p class="section-kicker">Sección dinámica con JavaScript</p>
+          <h2 id="dynamicMessage">Haz clic en los botones y cambia la vibra de la página.</h2>
+          <p class="interactive-copy">
+            Esta parte demuestra que el proyecto no es solamente estático. Tiene comportamiento dinámico real usando el archivo <strong>js/script.js</strong>.
+          </p>
+
+          <div class="action-row">
+            <button class="btn btn-primary" type="button" id="likeBtn">Me gusta</button>
+            <button class="btn btn-secondary" type="button" id="modeBtn">Modo carrera</button>
+          </div>
+
+          <div class="counter-panel">
+            <div>
+              <span class="counter-label">Contador de fans</span>
+              <strong id="likeCount">0</strong>
+            </div>
+            <div>
+              <span class="counter-label">Estado visual</span>
+              <strong id="modeText">Elegante</strong>
+            </div>
+          </div>
+        </article>
+
+        <aside class="glass side-panel">
+          <h3>Datos rápidos</h3>
+          <ul class="quick-list">
+            <li><span>Motor</span><strong>599 cc</strong></li>
+            <li><span>Arquitectura</span><strong>4 cilindros</strong></li>
+            <li><span>Estilo</span><strong>Supersport</strong></li>
+            <li><span>Favorita</span><strong>2007–2012</strong></li>
+          </ul>
+
+          <div class="project-structure">
+            <p>Estructura del proyecto</p>
+            <code>/index.html<br>/css/styles.css<br>/js/script.js</code>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>Proyecto preparado para GitHub Pages • CBR600RR Performance</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
